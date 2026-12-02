@@ -6,7 +6,7 @@
   "chunk_end": "2026-12-31",
   "parquet_file": "OANDA_XAUXAG_GoldSilver_1_2026-12-01_to_2026-12-31.parquet",
   "data_file": "OANDA_XAUXAG_GoldSilver_1_2026-12-01_to_2026-12-31.parquet",
-  "row_count": 937,
+  "row_count": 2653,
   "first_candle": {
     "time": 1796083200,
     "Time": "2026-12-01T00:00:00.000000000Z",
@@ -17,16 +17,16 @@
     "volume": 432
   },
   "last_candle": {
-    "time": 1796139360,
-    "Time": "2026-12-01T15:36:00.000000000Z",
-    "open": 83.422,
-    "high": 83.425,
-    "low": 83.354,
-    "close": 83.366,
-    "volume": 573
+    "time": 1796246160,
+    "Time": "2026-12-02T21:16:00.000000000Z",
+    "open": 82.124,
+    "high": 82.148,
+    "low": 82.112,
+    "close": 82.142,
+    "volume": 101
   },
   "csv_file": "OANDA_XAUXAG_GoldSilver_1_2026-12-01_to_2026-12-31.parquet",
-  "csv_row_count": 937,
+  "csv_row_count": 2653,
   "csv_first_candle": {
     "time": 1796083200,
     "Time": "2026-12-01T00:00:00.000000000Z",
@@ -37,17 +37,17 @@
     "volume": 432
   },
   "csv_last_candle": {
-    "time": 1796139360,
-    "Time": "2026-12-01T15:36:00.000000000Z",
-    "open": 83.422,
-    "high": 83.425,
-    "low": 83.354,
-    "close": 83.366,
-    "volume": 573
+    "time": 1796246160,
+    "Time": "2026-12-02T21:16:00.000000000Z",
+    "open": 82.124,
+    "high": 82.148,
+    "low": 82.112,
+    "close": 82.142,
+    "volume": 101
   },
   "status": "VERIFIED_PARTIAL",
-  "verified_at": "2026-12-01T15:37:09.000000000Z",
-  "generated_at": "2026-12-01T15:37:09.000000000Z",
+  "verified_at": "2026-12-02T21:17:37.000000000Z",
+  "generated_at": "2026-12-02T21:17:37.000000000Z",
   "download_request": {
     "total_api_blocks_in_run": 1,
     "chunk_api_blocks": 1,
@@ -55,8 +55,8 @@
     "permanent_error_details": [],
     "all_block_outcomes": [
       {
-        "from": "2026-12-01T00:00:00Z",
-        "to": "2026-12-01T15:37:00Z",
+        "from": "2026-12-01T15:31:00Z",
+        "to": "2026-12-02T21:17:00Z",
         "code": 200,
         "msg": "OK"
       }

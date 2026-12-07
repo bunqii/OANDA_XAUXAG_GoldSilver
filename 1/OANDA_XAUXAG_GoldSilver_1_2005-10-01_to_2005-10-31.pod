@@ -1,0 +1,87 @@
+{
+  "pod_version": "4.0",
+  "instrument": "XAU_XAG",
+  "granularity": "M1",
+  "chunk_start": "2005-10-01",
+  "chunk_end": "2005-10-31",
+  "parquet_file": "OANDA_XAUXAG_GoldSilver_1_2005-10-01_to_2005-10-31.parquet",
+  "data_file": "OANDA_XAUXAG_GoldSilver_1_2005-10-01_to_2005-10-31.parquet",
+  "row_count": 0,
+  "first_candle": null,
+  "last_candle": null,
+  "csv_file": "OANDA_XAUXAG_GoldSilver_1_2005-10-01_to_2005-10-31.parquet",
+  "csv_row_count": 0,
+  "csv_first_candle": null,
+  "csv_last_candle": null,
+  "status": "EMPTY",
+  "verified_at": "2026-12-07T07:37:37.000000000Z",
+  "generated_at": "2026-12-07T07:37:37.000000000Z",
+  "download_request": {
+    "total_api_blocks_in_run": 2307,
+    "chunk_api_blocks": 10,
+    "chunk_permanent_errors": 0,
+    "permanent_error_details": [],
+    "all_block_outcomes": [
+      {
+        "from": "2005-09-28T20:00:00Z",
+        "to": "2005-10-02T07:20:00Z",
+        "code": 200,
+        "msg": "OK"
+      },
+      {
+        "from": "2005-10-02T07:20:00Z",
+        "to": "2005-10-05T18:40:00Z",
+        "code": 200,
+        "msg": "OK"
+      },
+      {
+        "from": "2005-10-05T18:40:00Z",
+        "to": "2005-10-09T06:00:00Z",
+        "code": 200,
+        "msg": "OK"
+      },
+      {
+        "from": "2005-10-09T06:00:00Z",
+        "to": "2005-10-12T17:20:00Z",
+        "code": 200,
+        "msg": "OK"
+      },
+      {
+        "from": "2005-10-12T17:20:00Z",
+        "to": "2005-10-16T04:40:00Z",
+        "code": 200,
+        "msg": "OK"
+      },
+      {
+        "from": "2005-10-16T04:40:00Z",
+        "to": "2005-10-19T16:00:00Z",
+        "code": 200,
+        "msg": "OK"
+      },
+      {
+        "from": "2005-10-19T16:00:00Z",
+        "to": "2005-10-23T03:20:00Z",
+        "code": 200,
+        "msg": "OK"
+      },
+      {
+        "from": "2005-10-23T03:20:00Z",
+        "to": "2005-10-26T14:40:00Z",
+        "code": 200,
+        "msg": "OK"
+      },
+      {
+        "from": "2005-10-26T14:40:00Z",
+        "to": "2005-10-30T02:00:00Z",
+        "code": 200,
+        "msg": "OK"
+      },
+      {
+        "from": "2005-10-30T02:00:00Z",
+        "to": "2005-11-02T13:20:00Z",
+        "code": 200,
+        "msg": "OK"
+      }
+    ]
+  }
+}
